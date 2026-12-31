@@ -9,5 +9,33 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20261231-195235-2114-CaldSixtyEightProposedMissingValues",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "6c13228a2df44daa922478539ed4b453b1ea2fbabc3314202b7823f000c0f55a",
+      "source": {
+        "revision": "d1305d21976c1ab0f2112feaaddc36f6be9fe334",
+        "path": "README.md",
+        "sha256": "242d2630e7763a996fab4918ba35e34d7e26cf50a2124e04ad5d575784a3c6fe",
+        "authors": [
+          "Klaus Brockhaus"
+        ],
+        "locator": "OEIS A111339, revision 10, lines 2 through 5, listed terms and conjecture",
+        "prior_credit": "Klaus Brockhaus lists the 68 candidates in OEIS A111339. Cald’s earlier sequence appeared as Problem 356, and Robert C. Lyons reports a finite absence check."
+      },
+      "reading": {
+        "en": {
+          "statement": "Set $a_1=1$. For the $n$th prime $p_n$, choose $a_{n+1}=a_n-p_n$ if this is positive and new. Otherwise take $a_n+p_n$ if new, and $0$ if both choices fail. Is it true that none of these 68 values ever occurs in the sequence? $5,7,8,9,10,13,14,17,20,21$, $22,23,25,27,28,30,31,33,37,39$, $40,41,42,43,45,46,47,48,49,50$, $51,53,54,55,57,58,59,60,64,65$, $66,69,72,74,75,78,79,82,86,87$, $88,89,90,91,92,93,95,96,97,99$, $101,102,103,104,105,107,108,109$.",
+          "title": "Permanent absence of the sixty-eight proposed missing values of Cald’s sequence",
+          "value": "Permanent absence of the sixty-eight proposed missing values of Cald’s sequence"
+        },
+        "zh": {
+          "statement": "令 $a_1=1$，记第 $n$ 个素数为 $p_n$。若 $a_n-p_n$ 为正且没有出现过，就取它作下一项。否则，若 $a_n+p_n$ 没有出现过就取这个和，两者均不合要求时取 $0$。下列 68 个数是否都永远不会出现在这个数列中？$5,7,8,9,10,13,14,17,20,21$、$22,23,25,27,28,30,31,33,37,39$、$40,41,42,43,45,46,47,48,49,50$、$51,53,54,55,57,58,59,60,64,65$、$66,69,72,74,75,78,79,82,86,87$、$88,89,90,91,92,93,95,96,97,99$、$101,102,103,104,105,107,108,109$。",
+          "title": "Cald 数列的 68 个候选缺项是否永久不出现",
+          "value": "Cald 数列的 68 个候选缺项是否永久不出现"
+        }
+      }
+    }
+  }
 }
