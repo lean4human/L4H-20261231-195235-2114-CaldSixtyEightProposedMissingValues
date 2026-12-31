@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Stage zero yields one, the first prime is two, and the initial downward move is impossible, so the next term is three.",
+      "clause": "exclusion",
+      "conclusion": "At every stage the head avoids the complete list of 68 values printed in the pinned edition.",
+      "definitions": "A newest-first history records the seed and each selected value. Taking its head reads the current term.",
+      "dependencies": "The predicate Nat.Prime and its increasing enumeration supply the prime input. Finite list membership records prior terms and listed candidates.",
+      "hypotheses": "At stage n, the zero-based nth prime is the next positive prime in order. A downward move must be positive and unused.",
+      "nonvacuity": "The seed and each fallback define a value even when both candidate moves have been used. The conjecture is substantive for all such stages.",
+      "quantifiers": "The theorem ranges over all natural stages, from the seed at stage zero onward.",
+      "scope_and_credit": "Brockhaus’s fixed entry supplies the 68 printed values and proposes their absence. The independent numeric check confirms Lyons’s finite observation without supplying a global proof.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "0e6502e5aab20ec469a47b1a4a9cbecf31529370b156a16b48728784098a6381",
+  "repository": "lean4human/L4H-20261231-195235-2114-CaldSixtyEightProposedMissingValues",
+  "reviewer_operation": "site-review-eSDEFz41JevFb1koU5ah_ZEvYGxPIBKdpTmUJpIX4FA",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The audit checks the initial term, increasing prime index, all three priority branches and the history of values already used. It compares the full ordered list of 68 exclusions and the theorem’s unbounded range of sequence indices.",
+  "source_digest": "242d2630e7763a996fab4918ba35e34d7e26cf50a2124e04ad5d575784a3c6fe",
+  "target_id": "proposition"
+}
